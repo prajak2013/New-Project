@@ -1,0 +1,25 @@
+@layer components {
+
+    .login-container {
+        @apply min-h-screen flex flex-col items-center justify-center bg-gradient-to-br from-green-100 to-green-200 px-4;
+    }
+
+    .login-card {
+        @apply w-full max-w-md bg-white rounded-2xl shadow-xl p-8 !important;
+
+    }
+
+    .login-title {
+        @apply text-3xl font-bold text-gray-800 text-center;
+    }
+
+    .login-subtitle {
+        @apply text-gray-500 text-center mt-2 mb-6;
+    }
+
+    .divider {
+        @apply relative text-center text-sm text-gray-400;
+    }
+
+
+}
